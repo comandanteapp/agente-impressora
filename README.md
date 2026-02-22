@@ -2,12 +2,12 @@
 
 Este repositório contém o executável de configuração necessário para a comunicação entre o sistema web e as impressoras locais.
 
-## 🚀 O que é o Agente de Impressora?
-O **agente-impressora.exe** é um pequeno utilitário que permite que o nosso sistema web envie comandos diretamente para a sua impressora local sem a necessidade de abrir o diálogo de impressão do navegador a cada operação.
+## 🚀 O que é o Agente de Impressão?
+O **Agente.de.Impressao.v1.0.0.exe** é um pequeno utilitário que permite que o nosso sistema web envie comandos diretamente para a sua impressora local sem a necessidade de abrir o diálogo de impressão do navegador a cada operação.
 
 ## 🛠️ Instalação e Uso
 1. Vá até a seção **[Releases](https://github.com/comandanteapp/agente-impressora/releases)** deste repositório.
-2. Baixe a versão mais recente do arquivo `agente-impressora.exe`.
+2. Baixe a versão mais recente do arquivo `Agente.de.Impressao.v1.0.0.exe`.
 3. Execute o arquivo no seu computador Windows.
 4. Siga as instruções na tela para vincular sua impressora ao sistema.
 
